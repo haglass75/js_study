@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let string1 = `'문자'  "연결 " <p></p> `;
+      let string3 = "문자" + "연결 " + "<p></p>";
+      console.log(string3);
+
+      let string2 = "hello , world";
+      console.log(string1);
+      console.log(string2);
+      let price = 10000;
+      let wonSign = String.fromCharCode(8361); // '₩'
+      let result = wonSign + price;
+      console.log(result); // 👉 ₩10000
+      let dan = 3
+      let gugu = 8
+      let result2 = dan * gugu
+
+      let string = `${dan} 곱하기 ${gugu}은 ${result2 }입니다.`
+      let string5 = `${dan} 곱하기 ${gugu}은 ${dan * gugu }입니다.`
+      console.log(string);
+      console.log(string5);
+      let sum = 0.1 + 0.2
+      console.log(sum);
+      
+    </script>
+  </body>
+</html>
